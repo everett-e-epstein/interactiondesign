@@ -1,0 +1,9 @@
+Caption: 
+
+----
+
+Uuid: 6XSZxPNzV0Uaiovy
+
+----
+
+Template: blocks/image

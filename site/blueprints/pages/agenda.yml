@@ -1,0 +1,61 @@
+title: Agenda
+icon: 📅
+status:
+  draft: true
+  listed: true
+options:
+  changeSlug: false
+  delete: false
+  template: agenda
+
+children:
+  blueprint: agenda-day
+  sortBy: dayNumber
+  num: zero
+
+tabs:
+  content:
+    icon: text
+    label: Content
+    fields:
+      layout:
+        label: Layout
+        type: layout
+        layouts:
+          - "1/1"
+          - "1/2, 1/2"
+          - "1/3, 1/3, 1/3"
+        fieldsets:
+            heading:
+                extends: blocks/heading
+                fields:
+                  customId:
+                    label: Custom ID
+                    type: text
+                  customClass:
+                    label: Custom Class
+                    type: text
+            text:
+              extends: blocks/text
+              fields:
+                customId:
+                  label: Custom ID
+                  type: text
+                customClass:
+                  label: Custom Class
+                  type: text
+            list:
+              extends: blocks/list
+              fields:
+                customId:
+                  label: Custom ID
+                  type: text
+                customClass:
+                  label: Custom Class
+                  type: text
+            - image
+            - gallery
+            - video
+            - code
+            - markdown
+

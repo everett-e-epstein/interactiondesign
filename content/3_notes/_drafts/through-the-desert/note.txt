@@ -1,0 +1,29 @@
+Title: Print Presses
+
+----
+
+Text: [{"content":{"text":"<p>Once you have your paper, you might want to use a superior press to create a beautiful book, poster, or booklet.</p>"},"id":"b03f40c3-1dc5-4a89-8874-24f616f86e51","isHidden":false,"type":"text"},{"content":{"text":"<ul><li><u><a href=\"https://www.puritanpress.com\">Puritan Capital</a></u> — good press in southern NH.</li><li><u><a href=\"https://ghpmedia.com\">GHP</a></u> — press in CT, often used by the Yale GD community.</li><li><u><a href=\"https://www.classic-color.com\">Classic Color</a></u> — good press in Chicago, often used by James Goggin.</li><li><u><a href=\"https://lincoprinting.com\">Linco</a></u> — huge newspaper press on Long Island, very cheap!</li><li><u><a href=\"https://www.thestudleypress.com\">Studley Press</a></u> — good art book press in Mass (woman owned!)</li><li><u><a href=\"https://www.shapco.com\">Shapco</a></u> — well regarded press in Minneapolis.</li><li><u><a href=\"https://risolvestudio.com\">Risolve</a></u> — boutique riso press in PA.</li><li><u><a href=\"https://www.conveyor.studio\">Conveyor Studio</a></u> — boutique indigo digital press in NJ.</li></ul>"},"id":"aa2f89db-5c1b-4bed-8437-12c4ac79eaad","isHidden":false,"type":"list"}]
+
+----
+
+Cover: - file://C8pLux4spdsfhlQc
+
+----
+
+Date: 2020-09-05 00:00:00
+
+----
+
+Author: 
+
+----
+
+Tags: sahara, desert, africa
+
+----
+
+Subheading: 
+
+----
+
+Uuid: nFku43Ki3pyS9NyM

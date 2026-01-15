@@ -1,0 +1,29 @@
+Title: Web Typography
+
+----
+
+Text: [{"content":{"text":"<p>For all web based projects, these are excellent resources to help improve your typography online.</p>"},"id":"_nEOMzN6tX","isHidden":false,"type":"text"},{"content":{"text":"<ul><li><u><a href=\"https://prowebtype.com\">Professional Web Typography</a></u> — extensive guide to web typography by <br> Donny Trương. Particularly useful: <u><a href=\"https://prowebtype.com/setting-type/\">“Setting Type”</a></u>, <u><a href=\"https://prowebtype.com/seeing-typographic-details/\">“Typographic <br> Details”</a></u>, and <u><a href=\"https://prowebtype.com/styling-opentype-fonts/\">“Opentype Fonts”</a></u>.</li><li><u><a href=\"http://webtypography.net\">The Elements of Typographic Style Applied to the Web</a></u> — chapter-by-<br> chapter adaptation of Bringhurst for CSS by Richard Rutter.</li><li><u><a href=\"https://practicaltypography.com\">Practical Typography</a></u> — guide to typography basics with CSS equivalents <br> by Matthew Butterick.</li><li><u><a href=\"http://quotesandaccents.com\">Quotes &amp; Accents</a></u> — Jessica Hisch’s guide to typing quotes and accents.</li><li><u><a href=\"https://helpx.adobe.com/fonts/using/open-type-syntax.html\">Opentype in CSS</a></u> — guide to CSS for opentype features.</li><li><u><a href=\"https://open-foundry.com/fonts\">Open Foundry</a></u> — really great curated collection of good open source type.</li><li><u><a href=\"https://beautifulwebtype.com\">Beautiful Web Type</a></u> — another nice guide to the best free web fonts.</li><li><u><a href=\"https://velvetyne.fr\">Velvetyne</a></u> — free display fonts.</li><li><u><a href=\"https://fonts.adobe.com\">Adobe Fonts</a></u> — huge library of type, free for use with CC license.</li><li><u><a href=\"https://fonts.google.com\">Google Fonts</a></u> — relatively high quality library of free typefaces.</li><li><u><a href=\"https://www.fontsquirrel.com/tools/webfont-generator\">Fontsquirrel</a></u> — webfont generator.</li><li><u><a href=\"https://www.typewolf.com/free-fonts\">Definitive Guide to Free Fonts</a></u> — free “equivalents” to over 800 typefaces.</li><li><u><a href=\"https://fontstand.com\">Fontstand</a></u> — subscription-based web font hosting service.</li></ul>"},"id":"90c28358-46fa-452e-9910-f22b8d29cb61","isHidden":false,"type":"list"}]
+
+----
+
+Cover: - file://bvUQSVM1hFwhPlIs
+
+----
+
+Date: 2022-06-25 00:00:00
+
+----
+
+Author: 
+
+----
+
+Tags: forest, trees
+
+----
+
+Subheading: 
+
+----
+
+Uuid: jTP2YTVPzlmTTw6y

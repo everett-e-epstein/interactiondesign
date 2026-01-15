@@ -1,0 +1,26 @@
+Title: Pixel Portrait
+
+----
+
+Cover: 
+
+----
+
+Headline: 
+
+----
+
+Subheadline: 
+
+----
+
+Slug: pixel-portrait
+
+----
+
+Layout: [{"attrs":{"customclass":"exercise"},"columns":[{"blocks":[{"content":{"level":"h1","text":"Exercise: Pixel Portrait","customid":"","customclass":"project-wavey"},"id":"315609d5-3930-441a-9636-76e6ca141acc","isHidden":false,"type":"heading"},{"content":{"location":"web","image":[],"src":"https://popeyemagazine.jp/wp-content/uploads/2021/05/0d156488f2aa647dda532891cea669da.png","alt":"","caption":"Susan Kare, Steve Jobs icon","link":"","ratio":"","crop":"false"},"id":"e9ad1884-5565-42c8-a459-51d05cda4fb2","isHidden":false,"type":"image"},{"content":{"text":"<p><strong>Instructions</strong></p><p>Create a 32x32px self-portrait using <u><a href=\"http://faviconer.com/\">this</a></u> favicon generator tool or <u><a href=\"https://www.pixilart.com/draw\">this</a></u> pixel art tool. This portrait will be your fav-icon for your Hello, World! Project</p>","customid":"","customclass":""},"id":"be10477f-ac20-4a35-8f57-0a45871cb0c1","isHidden":false,"type":"text"},{"content":{"text":"<p><strong>References</strong></p>","customid":"","customclass":"border-above"},"id":"f88a5b3b-c0a2-42d8-adaf-2473303e0330","isHidden":false,"type":"text"},{"content":{"text":"<ul><li><a href=\"https://www.w3schools.com/html/html_favicon.asp\" target=\"_blank\">HTML Favicon</a></li><li><a href=\"https://images.artistsspace.org/j792j4t8\" target=\"_blank\">Artists Space</a></li><li><a href=\"https://wybiral.github.io/code-art/projects/hehehe/\" target=\"_blank\">FavIcon Music</a></li><li><a href=\"https://wybiral.github.io/code-art/projects/tiny-mirror/\" target=\"_blank\">Tiny Mirror</a></li></ul>","customid":"","customclass":"further-reading"},"id":"6991ea61-3ea7-4b6e-bc28-ccf042abb771","isHidden":false,"type":"list"}],"id":"620ca3e6-eabb-443f-b12c-c13b2436a9fe","width":"1/1"}],"id":"eafebdca-6c02-42ca-9bef-9032e32c73ea"}]
+
+----
+
+Uuid: lzumm02PcKA0OeEe
+

@@ -1,0 +1,33 @@
+Title: Flexbox
+
+----
+
+Layout: [{"attrs":{"customclass":"exercise"},"columns":[{"blocks":[{"content":{"level":"h1","text":"Exercise: Flexbox","customid":"","customclass":"project-wavey"},"id":"03414494-20ad-46f2-b109-dcc8bf7ef8d3","isHidden":false,"type":"heading"},{"content":{"location":"web","image":[],"src":"https://handmade-web.net/img/flex-practice.png","alt":"","caption":"","link":"","ratio":"","crop":"false"},"id":"b59f24f0-7844-4544-8ebc-c7cc1c444564","isHidden":false,"type":"image"}],"id":"6e95d9b2-c32f-4963-82a0-a8ba416608c1","width":"1/1"}],"id":"662a8305-d50b-4cb0-90ac-d812b56963a3"},{"attrs":{"customclass":"exercise"},"columns":[{"blocks":[{"content":{"text":"<p><strong>Overview</strong></p><p>The flexbox is one method we can use to start to create dynamic (flexible) layouts, grids, and compositions on our web pages. A flexbox has two basic parts: the flex container and flex items. We can turn any element into a flex container by giving it the property:</p>","customid":"","customclass":""},"id":"ed66a3c3-32ae-40ee-98f2-15d3c2e3140a","isHidden":false,"type":"text"},{"content":{"text":"<ul><li>display:flex;</li></ul>","customid":"","customclass":"exercise-no-bullet "},"id":"bb434df9-8fc4-4701-b693-1194c885bfe9","isHidden":false,"type":"list"},{"content":{"text":"<p>Any elements contained within this element (its children) will be considered flex items. Using flexbox, we can exercise greater control over the position, behavior, and alignment of the elements contained inside. Flex items can also be given <em>display:flex;</em> and will become flex containers themselves, allowing us to nest dynamic containers within dynamic containers.</p><p>For the purpose of this tutorial, we’ll just be focusing on the properties of the flex container and we’ll be referencing this guide:</p>","customid":"","customclass":""},"id":"b2ac6d37-d4db-421b-94a1-0315803da361","isHidden":false,"type":"text"},{"content":{"text":"<ul><li><a href=\"https://css-tricks.com/snippets/css/a-guide-to-flexbox/\" target=\"_blank\">CSS Tricks</a></li><li><a href=\"https://css-tricks.com/snippets/css/a-guide-to-flexbox/\" target=\"_blank\">Flexbox Guide</a></li></ul>","customid":"","customclass":"further-reading"},"id":"ae6f427d-9e33-4dce-a08d-ebba0384011d","isHidden":false,"type":"list"},{"content":{"text":"<p>After going through the guide, let’s practice some more by recreating the above image using flexbox.</p>","customid":"","customclass":""},"id":"3ee53f23-a3bb-4b9f-9722-00fada4542c2","isHidden":false,"type":"text"},{"content":{"text":"<p><strong>References</strong></p><p>Before beginning, let’s assess the compostion and try to determine how many flex containers we will need and what direction each should be set to (as a tip: we will need at least one large flex container for all of our other containers). Here’s a working example that you can inspect if you get lost or stuck:</p>","customid":"","customclass":"border-above"},"id":"164a48e4-d8a3-4faf-b46e-fac380991882","isHidden":false,"type":"text"},{"content":{"text":"<ul><li><a href=\"https://handmade-web.net/examples/flexbox/index.html\" target=\"_blank\">Example</a></li></ul>","customid":"","customclass":"further-reading"},"id":"f2631432-2851-4e3d-8801-64e1b38064f4","isHidden":false,"type":"list"},{"content":{"text":"<p>And finally, for more flexbox practice there is a small educational game called \"Flexbox Froggy.\" I recommend going through it once!</p>","customid":"","customclass":""},"id":"540193b4-582e-4c61-b0d3-5ad04f7a679a","isHidden":false,"type":"text"},{"content":{"text":"<ul><li><a href=\"https://flexboxfroggy.com/\" target=\"_blank\">Flexbox Froggy</a></li></ul>","customid":"","customclass":"further-reading"},"id":"dc43f178-79ee-4544-b100-92173b048338","isHidden":false,"type":"list"}],"id":"94ece324-41e6-40f2-a6c3-d9530d2fe66c","width":"1/1"}],"id":"6125b00b-0ac2-42ac-9525-c085fa1c26c8"}]
+
+----
+
+Address: 
+
+----
+
+Email: 
+
+----
+
+Phone: 
+
+----
+
+Social: 
+
+----
+
+Uuid: 8v1DkHGGvMqUPaQx
+
+----
+
+Headline: Syllabus
+
+----
+
+Subheadline: 

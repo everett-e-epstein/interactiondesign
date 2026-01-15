@@ -1,0 +1,26 @@
+Title: Malevich's Boxes
+
+----
+
+Cover: 
+
+----
+
+Headline: 
+
+----
+
+Subheadline: 
+
+----
+
+Slug: malevich-s-boxes
+
+----
+
+Layout: [{"attrs":{"customclass":"exercise"},"columns":[{"blocks":[{"content":{"level":"h1","text":"Exercise: Malevich's Boxes","customid":"","customclass":"project-wavey"},"id":"33a2542f-e8ac-4081-904c-584c8e711825","isHidden":false,"type":"heading"},{"content":{"location":"web","image":[],"src":"https://d1dzh206jt2san.cloudfront.net/posts-images/743X483/973_1533736170q3oyd.jpg","alt":"Why Was Kazimir Malevich's Black Square Painting So | Ideelart","caption":"Kazimir Malevich, Black Square Paintings","link":"","ratio":"","crop":"false"},"id":"1d96d0bd-6f8b-42a1-abd5-b12474a456e1","isHidden":false,"type":"image"},{"content":{"text":"<p>'In the year 1913, trying desperately to free art from the dead weight of the real world, I took refuge in the form of the square.' </p><p><em>—The Non-Objective World</em>, 1927, Kazimir Malevich</p>","customid":"","customclass":""},"id":"c5cb9080-8775-49ab-9683-df070753fdc4","isHidden":false,"type":"text"},{"content":{"text":"<p><strong>Instructions</strong></p><p>After remixing this <a href=\"https://glitch.com/edit/#!/malevich-boxes\" target=\"_blank\">code</a>, I'd like you to create 4 compositions of any sized square/s with the following amount of boxes in each:</p>","customid":"","customclass":""},"id":"29c6838c-4af1-4731-9a2a-8038d86f80bc","isHidden":false,"type":"text"},{"content":{"text":"<ul><li>1 box</li><li>2 boxes</li><li>3 boxes</li><li>4 boxes</li></ul>","customid":"","customclass":""},"id":"dbce7c04-c78e-474c-a984-9f516c860565","isHidden":false,"type":"list"},{"content":{"text":"<p>Feel free to experiment with color, scale, and gradient. Use the following position values at least once:</p>","customid":"","customclass":""},"id":"33b757a4-fb02-4b4f-8de9-8019da009a16","isHidden":false,"type":"text"},{"content":{"text":"<ul><li>Static</li><li>Relative&nbsp;</li><li>Fixed</li><li>Absolute</li></ul>","customid":"","customclass":""},"id":"ec882050-9bec-40ce-95cc-a79392c00897","isHidden":false,"type":"list"},{"content":{"text":"<p><strong>References</strong></p>","customid":"","customclass":"border-above"},"id":"019fb0ea-be02-4935-955f-94a7df4d3e06","isHidden":false,"type":"text"},{"content":{"text":"<ul><li><a href=\"https://www.w3schools.com/cssref/css3_pr_transform.asp\">Rotation</a></li><li><a href=\"https://www.w3schools.com/css/css_positioning.asp\" target=\"_blank\">Positioning</a></li><li><a href=\"https://www.w3schools.com/css/css_margin.asp\">Margin</a> </li><li><a href=\"https://www.w3schools.com/css/css_padding.asp\">Padding</a></li><li><a href=\"https://www.w3schools.com/cssref/css3_pr_box-sizing.asp\">Box Sizing</a></li><li><a href=\"https://css-tricks.com/almanac/properties/z/z-index/\">Z-index</a></li></ul>","customid":"","customclass":"further-reading"},"id":"cc92a064-9a18-4b8f-b582-984f2eabfe22","isHidden":false,"type":"list"}],"id":"4d80922a-4c82-42f7-8afc-b04a5e2a0d7e","width":"1/1"}],"id":"0531f6b6-a789-4d79-9f87-a33e39426616"}]
+
+----
+
+Uuid: eZglLcwECuHCxGzq
+

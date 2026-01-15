@@ -1,0 +1,26 @@
+Title: Abstract Composition
+
+----
+
+Cover: 
+
+----
+
+Headline: 
+
+----
+
+Subheadline: 
+
+----
+
+Slug: abstract-composition
+
+----
+
+Layout: [{"attrs":{"customclass":"exercise"},"columns":[{"blocks":[{"content":{"level":"h1","text":"Exercise: Abstract Composition","customid":"","customclass":"project-wavey"},"id":"315609d5-3930-441a-9636-76e6ca141acc","isHidden":false,"type":"heading"},{"content":{"location":"kirby","image":["file://GXfklZtb2bPAXADS"],"src":"","alt":"","caption":"Simone Hoàng's Website","link":"","ratio":"","crop":"false"},"id":"e9ad1884-5565-42c8-a459-51d05cda4fb2","isHidden":false,"type":"image"},{"content":{"text":"<p><strong>Instructions</strong></p><p>Using the following CSS properties create an abstract composition as a Glitch Website. Make sure to utilize nested divs (divs inside divs inside divs):</p>","customid":"","customclass":""},"id":"be10477f-ac20-4a35-8f57-0a45871cb0c1","isHidden":false,"type":"text"},{"content":{"text":"<ul><li>Padding</li><li>Margin</li><li>Border</li><li>Background-color</li><li>Float</li></ul>","customid":"","customclass":""},"id":"4cf3c5c6-1af3-46d1-b8e7-238a2e6c883d","isHidden":false,"type":"list"},{"content":{"text":"<p><strong>References</strong></p>","customid":"","customclass":"border-above"},"id":"f88a5b3b-c0a2-42d8-adaf-2473303e0330","isHidden":false,"type":"text"},{"content":{"text":"<ul><li><a href=\"https://i.pinimg.com/originals/6b/f0/2c/6bf02cf08609b99c5a017f29f0a82cd1.jpg\" target=\"_blank\">Vera Molnar</a></li><li><a href=\"https://www.google.com/search?q=Theo+van+Doesburg&amp;source=lnms&amp;tbm=isch&amp;sa=X&amp;ved=0ahUKEwjks-i-vebWAhVE7IMKHbaqDNoQ_AUICigB&amp;biw=1962&amp;bih=1232\" target=\"_blank\">Theo van Doesburg</a> <a href=\"https://i.pinimg.com/originals/76/a2/01/76a201b6e4642f4e3ce20631a7b3e6f3.jpg\" target=\"_blank\">here</a> <a href=\"http://www.theartstory.org/images20/works/van_doesburg_theo_2.jpg\" target=\"_blank\">here</a></li><li><a href=\"http://www.anoukanouk.com/\" target=\"_blank\">Anouk Anouk</a></li><li><a href=\"https://simonehoang.com/\" target=\"_blank\">Simone Hoang</a></li><li><a href=\"https://www.johnsonbanks.co.uk/\" target=\"_blank\">Johnson Banks</a></li><li><a href=\"https://kunstvereine.de/de\" target=\"_blank\">Kunstvereine</a></li><li><a href=\"http://www.abstractbrowsing.net/\" target=\"_blank\">Abstract Browsing</a></li><li><a href=\"https://www.google.com/search?biw=1962&amp;bih=1188&amp;tbm=isch&amp;sa=1&amp;q=restaurant+POS+software&amp;oq=restaurant+POS+software&amp;gs_l=psy-ab.3..0j0i24k1l9.5556.7759.0.7905.14.13.1.0.0.0.132.874.10j2.12.0....0...1.1.64.psy-ab..1.13.875...0i30k1j0i8i30k1j0i13k1.0.SYPj0KU2Ojs#imgrc=LDqPe0tD-XUQdM:\" target=\"_blank\">Restaurant POS software</a></li><li><a href=\"https://www.guggenheim.org/wp-content/uploads/2016/11/checklist-agnesmartin-ephemera-Dwan-Gallery-announcement.jpg\" target=\"_blank\">Gallery Poster</a></li><li><a href=\"http://78.media.tumblr.com/3eb79aea055356337fc04e311b2a847f/tumblr_oyasvlXfSb1s6vozgo1_1280.png\" target=\"_blank\">Koulacheck</a></li><li><a href=\"https://i.pinimg.com/originals/38/dc/c2/38dcc2d3730fcf19ba0277252b285c73.jpg\" target=\"_blank\">Newspaper Layout 1</a></li><li><a href=\"http://www.nytimes.com/images/2017/10/11/nytfrontpage/scan.pdf\" target=\"_blank\">Newspaper Layout 2</a></li></ul>","customid":"","customclass":"further-reading"},"id":"6991ea61-3ea7-4b6e-bc28-ccf042abb771","isHidden":false,"type":"list"}],"id":"620ca3e6-eabb-443f-b12c-c13b2436a9fe","width":"1/1"}],"id":"eafebdca-6c02-42ca-9bef-9032e32c73ea"}]
+
+----
+
+Uuid: RZslQGihw8gSpltc
+

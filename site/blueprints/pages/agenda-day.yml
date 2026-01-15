@@ -1,0 +1,35 @@
+title: Agenda Day
+icon: 📆
+status:
+  draft: true
+  listed: false
+
+tabs:
+  content:
+    icon: text
+    label: Content
+    fields:
+      dayNumber:
+        label: Day Number
+        type: number
+        required: true
+        help: The day number (1, 2, 3, etc.)
+      date:
+        label: Date
+        type: text
+        required: true
+        help: The date for this day (e.g., "January 22")
+      dateFull:
+        label: Full Date
+        type: text
+        help: The full date format (e.g., "January 22, 2026")
+      inClass:
+        label: In Class
+        type: textarea
+        help: Content for the "In class" section (HTML allowed)
+      forNextWeek:
+        label: For Next Week
+        type: textarea
+        help: Content for the "For next week" section (HTML allowed)
+
+

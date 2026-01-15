@@ -1,0 +1,29 @@
+Title: Project 3
+
+----
+
+Cover: - file://32Pm8nx4jDVob9bp
+
+----
+
+Headline: 
+
+----
+
+Subheadline: Accessibility Zoo
+
+----
+
+Layout: [{"attrs":{"customclass":""},"columns":[{"blocks":[{"content":{"level":"h4","text":"Translations","customid":"","customclass":""},"id":"e6f0a77e-d1b9-412d-876c-34f6f463b33a","isHidden":false,"type":"heading"}],"id":"d930d3cc-69d3-4775-9430-64ed41cdda8a","width":"1/1"}],"id":"d0336d92-eae1-4b01-8b95-fb71f2b7e434"},{"attrs":{"customclass":""},"columns":[{"blocks":[{"content":{"text":"<p><strong>Project Goal</strong></p>","customid":"","customclass":""},"id":"bbf31785-07c5-41fa-9bf0-346b2c28493a","isHidden":false,"type":"text"},{"content":{"text":"<ul><li>identify and explain a language other than your own native tongue</li><li>demonstrate understanding of the culture within the language is spoken</li><li>create a motion piece that’s conceptually driven by the culture to explore the language</li></ul>","customid":"","customclass":""},"id":"b2616bd4-ea52-470c-93e2-842dd6a5f7b7","isHidden":false,"type":"list"},{"content":{"text":"<p>Launching from your manifesto in which you spent time understanding what it meant to represent the intangible parts of yourself in a written and visual format, you will now move into representing a component of a language and culture that is not your own.</p><p>Chimamanda Adichie’s <em>Power of a Single Story</em> reminds us to be cognizant of what we think of a culture that is not our own. Asking us to question our sources and recognize that voices are flattened dimensionally when relying on schemas and stereotypes. Your own observational study in which you were tasked to not just see, but observe has set you up for looking closer to what opportunities exist such as those that Jane Fulton Suri has compiled in her Thoughtless Acts series.</p><p>From here you are given the latitude to determine the outcome. At first this may feel like a vast sea of possibilities. One without beacons for orientation that generates the feeling of being unsettled or uncertain. Thus, it is up to you to provide the beacons for yourself in order to develop a route to take.</p><p>What will be important is that you are able to properly define the context within which you are working so that you can then understand how the end piece needs to behave. It will give you the sense of boundaries needed to enter into the unknown. </p>","customid":"","customclass":""},"id":"3c1ea76e-43d6-4891-af72-3f1f73bfbdaf","isHidden":false,"type":"text"}],"id":"b6e98946-9fa8-4505-a067-115dbf637921","width":"1/2"},{"blocks":[{"content":{"text":"<ul><li>Outcomes can be framed as <strong>either</strong>...</li><li><strong>Abstracted:</strong> in which you are engaged in an outcome with no specific application. <ul><li>morphing from a shape to a word </li><li>conveying a symbolic aspect of a culture </li><li>exploration of typographic components </li><li>a translational visual of a word or short phrase from one language to another</li></ul></li><li><strong>Applied:</strong> in which you’re designing for a specifictype of engagement.<ul><li>a linguistics visual for understanding spellingor pronunciation</li><li>a conference on the subject</li><li>an app/web animation</li></ul></li></ul>","customid":"","customclass":"project3-components"},"id":"65af0f74-5c65-4f55-a28e-dea15c13177b","isHidden":false,"type":"list"},{"content":{"text":"","customid":"","customclass":""},"id":"8eb5e95b-2260-41aa-8d31-a872f7bce98e","isHidden":false,"type":"text"}],"id":"478db73a-dda2-497f-809e-1a118d82c298","width":"1/2"}],"id":"876062fa-d148-485a-867d-c781245ece86"}]
+
+----
+
+Text: <p>Cras mattis consectetur purus sit amet fermentum. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed posuere consectetur est at lobortis. Donec id elit non mi porta gravida at eget metus. Curabitur blandit tempus porttitor. Aenean lacinia bibendum nulla sed consectetur.</p><p>Donec sed odio dui. Fusce dapibus, tellus ac cursus commodo, tortor mauris condimentum nibh, ut fermentum massa justo sit amet risus. Nulla vitae elit libero, a pharetra augue. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus.</p>
+
+----
+
+Tags: ocean, water, blue
+
+----
+
+Uuid: D4DuOwcJk0fL0twA

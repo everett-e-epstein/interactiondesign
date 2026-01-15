@@ -1,0 +1,33 @@
+Title: Malevich’s Boxes
+
+----
+
+Layout: [{"attrs":{"customclass":"exercise"},"columns":[{"blocks":[{"content":{"level":"h1","text":"Exercise: Malevich’s Boxes","customid":"","customclass":"project-wavey"},"id":"03414494-20ad-46f2-b109-dcc8bf7ef8d3","isHidden":false,"type":"heading"},{"content":{"location":"web","image":[],"src":"https://d1dzh206jt2san.cloudfront.net/posts-images/743X483/973_1533736170q3oyd.jpg","alt":"Why Was Kazimir Malevich's Black Square Painting So | Ideelart","caption":"Kazimir Malevich, Black Square Paintings","link":"","ratio":"","crop":"false"},"id":"6deefd50-054a-442c-a0b2-8fea394158ae","isHidden":false,"type":"image"},{"content":{"text":"<p>‘In the year 1913, trying desperately to free art from the dead weight of the real world, I took refuge in the form of the square.’ </p><p><em>—The Non-Objective World</em>, 1927, Kazimir Malevich</p>","customid":"","customclass":""},"id":"30718afe-f6f2-42f6-8e86-f151b30a8651","isHidden":false,"type":"text"}],"id":"6e95d9b2-c32f-4963-82a0-a8ba416608c1","width":"1/1"}],"id":"662a8305-d50b-4cb0-90ac-d812b56963a3"},{"attrs":{"customclass":"exercise"},"columns":[{"blocks":[{"content":{"text":"<p><strong>Instructions</strong></p><p>Bringing this <u><a href=\"https://drive.google.com/drive/folders/0B9hCsT-q3YRLVm56bHZUQzZsSXM\">starter kit</a></u> into Glitch, I'd like you to create 4 compositions of any sized square/s with the following amount of boxes in each: </p>","customid":"","customclass":""},"id":"ed66a3c3-32ae-40ee-98f2-15d3c2e3140a","isHidden":false,"type":"text"},{"content":{"text":"<ul><li>1 box</li><li>2 boxes</li><li>3 boxes</li><li>4 boxes</li></ul>","customid":"","customclass":""},"id":"593bb04e-01c7-4473-b70c-777f972f46ec","isHidden":false,"type":"list"},{"content":{"text":"<p>Use the following position values at least once:</p>","customid":"","customclass":""},"id":"84dc5107-c92b-408f-a70d-311002be4f50","isHidden":false,"type":"text"},{"content":{"text":"<ul><li>Static</li><li>Relative&nbsp;</li><li>Fixed</li><li>Absolute</li></ul>","customid":"","customclass":""},"id":"54dccb0a-06de-4b35-9029-0fcb19289b74","isHidden":false,"type":"list"},{"content":{"text":"<p><strong>References</strong></p>","customid":"","customclass":"border-above"},"id":"540193b4-582e-4c61-b0d3-5ad04f7a679a","isHidden":false,"type":"text"},{"content":{"text":"<ul><li><a href=\"https://www.w3schools.com/cssref/css3_pr_transform.asp\">Rotation</a></li><li><a href=\"https://www.w3schools.com/css/css_positioning.asp\" target=\"_blank\">Positioning</a></li><li><a href=\"https://www.w3schools.com/css/css_margin.asp\">Margin</a> </li><li><a href=\"https://www.w3schools.com/css/css_padding.asp\">Padding</a></li><li><a href=\"https://www.w3schools.com/cssref/css3_pr_box-sizing.asp\">Box Sizing</a></li><li><a href=\"https://css-tricks.com/almanac/properties/z/z-index/\">Z-index</a></li></ul>","customid":"","customclass":"further-reading"},"id":"ae6f427d-9e33-4dce-a08d-ebba0384011d","isHidden":false,"type":"list"}],"id":"94ece324-41e6-40f2-a6c3-d9530d2fe66c","width":"1/1"}],"id":"6125b00b-0ac2-42ac-9525-c085fa1c26c8"}]
+
+----
+
+Address: 
+
+----
+
+Email: 
+
+----
+
+Phone: 
+
+----
+
+Social: 
+
+----
+
+Uuid: poTyOdshvc1PtnvD
+
+----
+
+Headline: Syllabus
+
+----
+
+Subheadline: 

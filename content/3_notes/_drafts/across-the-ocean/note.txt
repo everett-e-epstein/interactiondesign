@@ -1,0 +1,29 @@
+Title: Essential Readings
+
+----
+
+Text: [{"content":{"text":"<p>These readings are key to developing beautiful typography. Please read them, it will make an immediate difference in your design.</p>"},"id":"bfd337c0-76e3-4934-9d6e-4a81c3afb790","isHidden":false,"type":"text"},{"content":{"text":"<ul><li>Robert Bringhurst, <u><a href=\"https://www.amazon.com/Elements-Typographic-Style-Robert-Bringhurst/dp/0881791326\"><em>The Elements of Typographic Style</em></a></u> (<u><a href=\"https://drive.google.com/file/d/1ObIsMKH4ZoavkISAb-paxwO7DmyTAs1E/view?usp=sharing\">PDF</a></u>)</li><li>Jost Hochuli, <u><a href=\"https://www.typotheque.com/books/detail_in_typography\"><em>Detail in Typography</em></a></u> (<u><a href=\"https://drive.google.com/file/d/1zLQuBXi6i4hX0suR8Bir5mpOQrdrkzts/view?usp=sharing\">PDF</a></u>)</li><li>Robert Bringhurst, <em>A Short History of the Printed Word</em></li><li>Cyrus Highsmith, <em>Inside Paragraphs</em></li><li>John Kane, <em>A Type Primer</em></li><li>Robin Kinross, <em>Modern Typography</em></li><li>Ellen Lupton, <em>Thinking With Type</em></li><li>Gerrit Noordzij, <em>The Stroke</em></li><li>Jason Santa Maria, <em>On Web Typography</em></li><li>Fred Smeijers, <em>Type Now: A Manifesto</em></li></ul>"},"id":"e288ca92-8476-483f-86b6-d56970964878","isHidden":false,"type":"list"}]
+
+----
+
+Cover: - file://g50kLObum3CCcCX0
+
+----
+
+Date: 2023-04-21 00:00:00
+
+----
+
+Author: 
+
+----
+
+Tags: ocean, pacific
+
+----
+
+Subheading: 
+
+----
+
+Uuid: QJJVlR8YxRqritd9

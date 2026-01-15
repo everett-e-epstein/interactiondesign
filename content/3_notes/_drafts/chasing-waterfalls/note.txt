@@ -1,0 +1,29 @@
+Title: Print Resources
+
+----
+
+Text: [{"content":{"text":"<p>When it comes to printing a book (or manifesto), these resources will be super helpful: </p>"},"id":"fff3f248-9a0f-44ec-af0c-a59126be24a4","isHidden":false,"type":"text"},{"content":{"text":"<ul><li><u><a href=\"https://www.frenchpaper.com\">French Paper</a></u> — great paper mill with small sizes/quantities available.</li><li><u><a href=\"https://www.neenahpaper.com\">Neenah Paper</a></u> — premium paper mill with wide selection.</li><li><u><a href=\"https://www.mohawkconnects.com\">Mohawk Paper</a></u> — ditto.</li><li><u><a href=\"http://www.paper-paper.com/weight.html\">Paperpaper</a></u> — useful paper weight conversion chart.</li><li><u><a href=\"https://www.talasonline.com/bookbinding-supplies\">Talas</a></u> — good, inexpensive online source for bookbinding supplies.</li><li><u><a href=\"https://www.lulu.com\">Lulu</a></u> — cheap print-on-demand service with limited paper and formats.</li><li><u><a href=\"https://mixam.com\">Mixam</a></u> — Lulu alternative used by some of the grads for thesis.</li><li><u><a href=\"https://smartpress.com\">Smartpress</a></u> — really awesome premium print-on-demand service with lots <br> of paper and format options.</li><li><u><a href=\"https://www.newspaperclub.com\">Newspaper Club</a></u> — great print-on-demand service for newspapers <br> formats, but with some quirky limitations.</li></ul>"},"id":"8289af76-2652-4ac3-8303-a9a3e36360cc","isHidden":false,"type":"list"}]
+
+----
+
+Cover: - file://KuOQtbHoSFxxRJF5
+
+----
+
+Date: 2021-10-05 00:00:00
+
+----
+
+Author: 
+
+----
+
+Tags: water, nature, waterfalls, landscape
+
+----
+
+Subheading: 
+
+----
+
+Uuid: T18qI7ZUqldFRwhl

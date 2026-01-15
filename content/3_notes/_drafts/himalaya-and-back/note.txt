@@ -1,0 +1,29 @@
+Title: Readings
+
+----
+
+Text: [{"content":{"text":"<p>Here's a collection of additional graphic design readings for your use. Feel free to browse through.</p>"},"id":"b2fa1bc8-3e8a-44fe-bb74-e8f97ba99485","isHidden":false,"type":"text"},{"content":{"text":"<ul><li>Tauba Auerbach  <u><a href=\"http://veryinteractive.net/content/2-library/60-perseverence/auerbach-p-e-r-s-e-v-e-r-e.pdf\">“(p)(e)(r)(s)(e)(v)(e)(r)(e)”</a></u>&nbsp;</li><li>Bianca Berning  <u><a href=\"https://www.alphabettes.org/language-as-design-criteria-part-i/\">“Language as Design Criteria”</a></u> (Part 1 &amp; 2)</li><li>Matthew Butterick <u><a href=\"https://practicaltypography.com/drowning-the-crystal-goblet.html\">“Drowning the Crystal Goblet”</a></u></li><li>Dexter Sinister  <u><a href=\"https://vimeo.com/65248695\">“Letter &amp; Spirit”</a></u> (video)</li><li>Dexter Sinister <a href=\"http://www.servinglibrary.org/journal/1/a-note-on-the-type\"> </a><u><a href=\"http://www.servinglibrary.org/journal/1/a-note-on-the-type\">“A Note on the Type”</a></u> (download PDF)</li><li>Paul Elliman  <u><a href=\"http://t-y-p-o-g-r-a-p-h-y.org/MEDIA/PDF/MyTypographies.pdf\">“My Typographies”</a></u></li><li>Bethany Heck <u><a href=\"https://medium.com/s/about-face/the-value-of-multi-typeface-design-ccd67227b0ee\">“The Value of Multi-Typeface Design”</a></u>&nbsp;</li><li>Indra Kupferschmid <u><a href=\"https://www.printmag.com/imprint/the-essentials-of-web-typography/\">“The Essentials of Web Typography”</a></u></li><li>Indra Kupferschmid  <u><a href=\"http://kupferschrift.de/cms/2016/01/type-classification-texts/\">“Some Type Genres Explained”</a></u></li><li>Indra Kupferschmid  <u><a href=\"https://vimeo.com/207370918\">“Using Type in the Digital Realm”</a></u> (video)</li><li>Jürg Lehni  <u><a href=\"https://www.typotheque.com/articles/typeface_as_programme\">“Typeface as Programme”</a></u></li><li>Robin Rendle <u><a href=\"https://robinrendle.com/essays/new-web-typography/\">“The New Web Typography”</a></u></li><li>Émilie Rigaud  <u><a href=\"http://www.alphabettes.org/japanese-typography-motogi/\">“Japanese typography &amp; Motogi”</a></u></li><li>Paul Shaw  <u><a href=\"http://www.paulshawletterdesign.com/2013/10/ten-simple-rules-for-researching-letterforms/\">“Ten Simple Rules for Researching Letterforms”</a></u></li><li>Juliet Shen  <u><a href=\"https://typeculture.com/academic-resource/articles-essays/aesthetic-innovation-in-indigenous-typefaces-designing-a-lushootseed-font/\">“Aesthetic Innovation in Indigenous Typefaces”</a></u>&nbsp;</li><li>Nick Sherman  <u><a href=\"https://alistapart.com/blog/post/variable-fonts-for-responsive-design\">“Variable Fonts for Responsive Design”</a></u></li><li>Nick Sherman  <u><a href=\"http://nicksherman.com/AEA14/\">“The Future of Responsive Typography”&nbsp;</a></u></li><li>Kris Sowersby  <u><a href=\"https://klim.co.nz/blog/welcome-to-the-infill-font-foundry/\">“Welcome to the Infill Font Foundry”</a></u></li></ul>"},"id":"23f72d10-d304-460d-9264-773dfcadf40f","isHidden":false,"type":"list"}]
+
+----
+
+Cover: - file://W9MvGuHMRJOY0NAA
+
+----
+
+Date: 2023-09-13 00:00:00
+
+----
+
+Author: 
+
+----
+
+Tags: environment, nepal, mountains
+
+----
+
+Subheading: 
+
+----
+
+Uuid: nRb6jA7zJf4Gv8Ti

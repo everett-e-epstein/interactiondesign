@@ -1,0 +1,26 @@
+Title: Responsive Page
+
+----
+
+Cover: 
+
+----
+
+Headline: 
+
+----
+
+Subheadline: 
+
+----
+
+Slug: responsive-page
+
+----
+
+Layout: [{"attrs":{"customclass":"exercise"},"columns":[{"blocks":[{"content":{"level":"h1","text":"Exercise: Responsive Page","customid":"","customclass":"project-wavey"},"id":"315609d5-3930-441a-9636-76e6ca141acc","isHidden":false,"type":"heading"},{"content":{"location":"kirby","image":["file://2EIunpkviqxUDrVp"],"src":"","alt":"Find & Share on GIPHY","caption":"","link":"","ratio":"","crop":"false"},"id":"72a9aea4-2d74-41bc-bc23-83ec3ae7d59c","isHidden":false,"type":"image"},{"content":{"text":"<p><strong>Instructions</strong></p><p>Any website you design will have to be responsive, since many if not most users look at web content in transit (on mobile devices.) Responsive websites "respond" to the user's behavior and environment based on screen size, platform and orientation. It consists of a mix of flexible grids and layouts, images and CSS media queries. </p><p>This workshop looks specifically at media queries. It's not useful to target specific devices since new devices come out all the time. Instead, media queries can be used to target numerical breakpoints (browser widths) to the best of their advantage. We will use max-width values, but there is also min-width, and ranges using min and max browser widths together.</p>","customid":"","customclass":""},"id":"be10477f-ac20-4a35-8f57-0a45871cb0c1","isHidden":false,"type":"text"},{"content":{"text":"<ul><li><a href=\"https://glitch.com/edit/#!/responsiveexample\" target=\"_blank\">Example Site</a></li></ul>","customid":"","customclass":"further-reading"},"id":"3e54ddc1-c236-487c-9e93-b537d2fda61c","isHidden":false,"type":"list"},{"content":{"text":"<ul><li><u>Step 1</u>: Style this <u><a href=\"https://drive.google.com/open?id=1jGIEqRTaqliYz1x_InC7uQ4yrjHRYGrz\">article</a></u> how you like.</li><li><u>Step 2</u>: Adapt the text to the following 5 media queries:<ul><li>@media screen and (max-width: 1024px)&nbsp;</li><li>@media screen and (max-width: 768px)&nbsp;</li><li>@media screen and (max-width: 600px)&nbsp;</li><li>@media screen and (max-width: 480px)&nbsp;</li><li>@media screen and (max-width: 320px) *to view this width: use mobile mode in the Developer Tools</li></ul></li><li><u>Step 2a</u>: Choose 5 properties to change on the body, h1, h2, and p tags, for each media query. For example:&nbsp;<ul><li>padding on body</li><li>font-size of h1, h2, and p&nbsp;</li><li>line-height of p</li><li>font-family of h1</li><li>color of h1, h2, and p&nbsp;</li></ul></li></ul>","customid":"","customclass":""},"id":"59eae8af-425b-4b39-83f6-2721815cd659","isHidden":false,"type":"list"},{"content":{"text":"<p><strong>Resources</strong></p>","customid":"","customclass":"border-above"},"id":"1448cb5e-8f41-48f7-b9ad-a2b71e47bb68","isHidden":false,"type":"text"},{"content":{"text":"<ul><li><a href=\"http://mediaqueri.es/\">mediaqueri.es</a></li><li><a href=\"http://embedresponsively.com/\">Responsive video and maps</a></li><li><a href=\"http://ami.responsivedesign.is/\">Ami.responsivedesign.is</a></li><li><a href=\"https://www.w3schools.com/css/css_rwd_mediaqueries.asp\">W3 Schools</a></li><li><a href=\"https://responsivedesign.is/develop/browser-feature-support/media-queries-for-common-device-breakpoints/\">Common breakpoints</a></li></ul>","customid":"","customclass":"further-reading"},"id":"7b446ddb-0390-4dc4-b083-fc38681c61c9","isHidden":false,"type":"list"},{"content":{"text":"<p><strong>References</strong></p>","customid":"","customclass":""},"id":"f88a5b3b-c0a2-42d8-adaf-2473303e0330","isHidden":false,"type":"text"},{"content":{"text":"<ul><li><a href=\"http://responsivelogos.co.uk/\">responsivelogos.co.uk</a></li><li><a href=\"http://oliverlaric.com/pixel.htm\">oliverlaric.com/pixel.htm</a></li><li><a href=\"http://www.intotime.com/\">intotime.com</a></li><li><a href=\"http://whitney.org/\">whitney.org</a></li><li><a href=\"http://www.bloomberg.com/\">www.bloomberg.com</a></li><li><a href=\"http://www.untold-stories.net/\">untold-stories.net</a></li><li><a href=\"http://archtober.org\">archtober.org</a>&nbsp;&nbsp;</li><li><a href=\"http://julieriisandersen.dk/projects\">julieriisandersen.dk</a></li></ul>","customid":"","customclass":"further-reading"},"id":"6991ea61-3ea7-4b6e-bc28-ccf042abb771","isHidden":false,"type":"list"}],"id":"620ca3e6-eabb-443f-b12c-c13b2436a9fe","width":"1/1"}],"id":"eafebdca-6c02-42ca-9bef-9032e32c73ea"}]
+
+----
+
+Uuid: GDaoejdRJPltoTH8
+

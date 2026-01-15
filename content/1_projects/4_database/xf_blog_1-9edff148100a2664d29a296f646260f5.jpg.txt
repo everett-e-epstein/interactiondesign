@@ -1,0 +1,9 @@
+Caption: 
+
+----
+
+Uuid: efe7xvxnMsFo7Ghy
+
+----
+
+Template: blocks/image
